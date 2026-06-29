@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "updatedAt": "2026-06-25T14:06:11.679Z",
+    "schemaVersion": 1
+  },
+  "sections": [
+    {
+      "id": "id_mqtka0hg_yn7fs8z",
+      "name": "Quotidianità",
+      "caption": "Love rarely announces itself with grand gestures, but by the quiet moments shared between them. It lives in the days that look ordinary, in the routines repeated so many times they become a language of their own. \nStorms come and go, season change, and time slowly takes away what once seemed permanent. Yet some bonds remain untouched, held together by years of care, patience and devotion. \nIn the end, what matters is not what the wind carries away, but what two hearts have chosen to protect together.\n\nQuotidianità is a reflection on a love that has grown through a lifetime of ordinary days, proving that the simplest gestures are often the most enduring.",
+      "photos": [
+        {
+          "id": "id_mqtkaiii_wluuoxf",
+          "path": "assets/portfolio/sections/id_mqtka0hg_yn7fs8z/id_mqtkaiii_wluuoxf.webp",
+          "metadata": {
+            "iso": 320,
+            "aperture": "f/16",
+            "shutterSpeed": "1/250s",
+            "focalLength": "55mm",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "camera": "FUJIFILM X-T20",
+            "dateTaken": "2026-06-10T15:42:48.000Z",
+            "width": 6000,
+            "height": 4000
+          }
+        },
+        {
+          "id": "id_mqtkaiv4_bb69x1m",
+          "path": "assets/portfolio/sections/id_mqtka0hg_yn7fs8z/id_mqtkaiv4_bb69x1m.webp",
+          "metadata": {
+            "iso": 500,
+            "aperture": "f/4",
+            "shutterSpeed": "1/250s",
+            "focalLength": "55mm",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "camera": "FUJIFILM X-T20",
+            "dateTaken": "2026-06-10T13:57:01.000Z",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        {
+          "id": "id_mqtkaj9z_ofyc2nx",
+          "path": "assets/portfolio/sections/id_mqtka0hg_yn7fs8z/id_mqtkaj9z_ofyc2nx.webp",
+          "metadata": {
+            "iso": 500,
+            "aperture": "f/4",
+            "shutterSpeed": "1/250s",
+            "focalLength": "55mm",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "camera": "FUJIFILM X-T20",
+            "dateTaken": "2026-06-10T13:57:09.000Z",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        {
+          "id": "id_mqtkajo9_qmgqv6z",
+          "path": "assets/portfolio/sections/id_mqtka0hg_yn7fs8z/id_mqtkajo9_qmgqv6z.webp",
+          "metadata": {
+            "iso": 500,
+            "aperture": "f/4",
+            "shutterSpeed": "1/250s",
+            "focalLength": "55mm",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "camera": "FUJIFILM X-T20",
+            "dateTaken": "2026-06-10T13:57:40.000Z",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        {
+          "id": "id_mqtkak2i_rva8waz",
+          "path": "assets/portfolio/sections/id_mqtka0hg_yn7fs8z/id_mqtkak2i_rva8waz.webp",
+          "metadata": {
+            "iso": 500,
+            "aperture": "f/4",
+            "shutterSpeed": "1/250s",
+            "focalLength": "55mm",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "camera": "FUJIFILM X-T20",
+            "dateTaken": "2026-06-10T13:58:01.000Z",
+            "width": 1920,
+            "height": 1280
+          }
+        }
+      ],
+      "subsections": []
+    }
+  ]
+}

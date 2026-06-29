@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "configVersion": 1,
+    "updatedAt": "2026-06-25T13:52:02.932Z"
+  },
+  "profile": {
+    "name": "Sofia Lucrezia Spampinato",
+    "age": "23",
+    "bio": "I believe every journey tells a story worth remembering. Inspired by the world around me, I use photography to capture authentic moments and meaningful details. Travel has shaped the way I see and document life, encouraging me to look beyond the obvious and find beauty in the unexpected.\n\nEach image is an invitation to pause, observe, and connect with a place, a moment or an emotion.",
+    "photographyExperience": "1 year",
+    "specializations": [
+      "Travel",
+      "Landscape",
+      "Architecture",
+      "Interior",
+      "Street"
+    ],
+    "profileImagePath": "",
+    "heroImagePath": "",
+    "social": {
+      "website": "",
+      "instagram": "ssofiaspampinato",
+      "twitter": "",
+      "behance": "",
+      "linkedin": ""
+    }
+  },
+  "sections": []
+}
